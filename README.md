@@ -55,3 +55,10 @@ Dotata di un'interfaccia grigio scuro neutro con testi grigio chiaro e splash sc
 ### Copyright e Licenza
 **Copyright © 2026 Marco M. Mariani — MODICIA O.S. Development Team (`MODICIA di Mariani Marco Mario`).**  
 Distribuito con licenza **GPLv3 + CC BY 4.0** ([https://www.modiciaos.cloud/licenze.html](https://www.modiciaos.cloud/licenze.html)). Consulta `LICENSE.txt` per i termini completi.
+
+<img width="680" height="380" alt="Screenshot 2026-12-27 105931" src="https://github.com/user-attachments/assets/67a7d1dc-8e02-4900-8083-1e86eb8a1aec" />
+<img width="1282" height="792" alt="Screenshot 2026-12-27 105948" src="https://github.com/user-attachments/assets/db9c59db-4cd4-4bc1-80d8-5888574a76eb" />
+<img width="1277" height="789" alt="Screenshot 2026-12-27 110109" src="https://github.com/user-attachments/assets/98443b48-146b-43b9-bc68-c7e686c7e959" />
+
+
+
